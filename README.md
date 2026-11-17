@@ -4,6 +4,7 @@
 
 # NidoAgent — Môi Trường Lập Trình AI Tự Trị & Native APM (Autonomous AI Coding IDE)
 
+[![Website](https://img.shields.io/badge/Website-agent.nido--holdings.com-38bdf8?logo=googlechrome&logoColor=white)](https://agent.nido-holdings.com)
 [![Latest Release](https://img.shields.io/github/v/release/stevedat/nidoagent-releases?label=Release&color=10b981)](https://github.com/stevedat/nidoagent-releases/releases/latest)
 [![Homebrew Cask](https://img.shields.io/badge/Homebrew-stevedat%2Ftap%2Fnidoagent-FBB040?logo=homebrew)](https://github.com/stevedat/homebrew-tap)
 [![NidoPulse APM](https://img.shields.io/badge/NidoPulse-Rustrak_Native_APM-6366f1)](https://nido-holdings.com/projects/nidoagent)
