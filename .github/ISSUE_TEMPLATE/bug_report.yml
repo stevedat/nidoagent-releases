@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug, crash, or unexpected behavior in NidoAgent
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System & Architecture
+      options:
+        - macOS Apple Silicon (arm64)
+        - macOS Intel (x64)
+        - Windows 10/11 (x64)
+        - Windows 11 (ARM64)
+        - Linux (x86_64)
+        - Linux (ARM64)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: NidoAgent Version
+      placeholder: "e.g. v1.5.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and steps to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or stack trace (optional)
+      render: text

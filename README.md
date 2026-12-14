@@ -2,78 +2,86 @@
   <img src="assets/OG-Banner-1200x630.png" alt="NidoAgent — Autonomous AI Coding IDE, Native APM & Apple Remote Control" width="100%" />
 </p>
 
-# NidoAgent — Môi Trường Lập Trình AI Tự Trị & Native APM (Autonomous AI Coding IDE)
+<p align="center">
+  <strong>English</strong> · <a href="docs/README.vi.md">Tiếng Việt</a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-agent.nido--holdings.com-38bdf8?logo=googlechrome&logoColor=white)](https://agent.nido-holdings.com)
-[![Latest Release](https://img.shields.io/github/v/release/stevedat/nidoagent-releases?label=Release&color=10b981)](https://github.com/stevedat/nidoagent-releases/releases/latest)
-[![Homebrew Cask](https://img.shields.io/badge/Homebrew-stevedat%2Ftap%2Fnidoagent-FBB040?logo=homebrew)](https://github.com/stevedat/homebrew-tap)
-[![NidoPulse APM](https://img.shields.io/badge/NidoPulse-Rustrak_Native_APM-6366f1)](https://nido-holdings.com/projects/nidoagent)
-[![Platform](https://img.shields.io/badge/Platform-macOS_%7C_Windows_%7C_Linux-38bdf8)](https://github.com/stevedat/nidoagent-releases/releases/latest)
+<p align="center">
+  <a href="https://github.com/stevedat/nidoagent-releases/releases/latest"><img src="https://img.shields.io/github/v/release/stevedat/nidoagent-releases?style=flat-square&label=Release&color=10b981" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/macOS-13.4%2B%20Apple%20Silicon-0f172a?style=flat-square&logo=apple&logoColor=white" alt="macOS Apple Silicon" />
+  <img src="https://img.shields.io/badge/Windows%20%7C%20Linux-x64-334155?style=flat-square" alt="Windows and Linux x64" />
+  <a href="https://github.com/stevedat/homebrew-tap"><img src="https://img.shields.io/badge/Homebrew-stevedat%2Ftap%2Fnidoagent-FBB040?style=flat-square&logo=homebrew&logoColor=black" alt="Homebrew Cask" /></a>
+  <a href="https://agent.nido-holdings.com"><img src="https://img.shields.io/badge/Website-agent.nido--holdings.com-0284c7?style=flat-square" alt="Website" /></a>
+</p>
 
-**NidoAgent** là môi trường điều phối tác nhân lập trình AI tự trị (**Autonomous AI Coding IDE**) dành cho **macOS, Windows 10/11 và Linux**, tích hợp sẵn hệ thống giám sát lỗi nội bộ tốc độ cao **NidoPulse (Rustrak Native APM `:18080`)**, điều khiển trình giả lập di động **Android Emulator & iOS Simulator**, trình duyệt nhúng **NidoAgent CLI** và cầu nối điều khiển từ xa **NidoBridge** trên hệ sinh thái Apple (iPhone, iPad, Apple Watch, Apple TV).
+# NidoAgent
 
----
-
-## 📦 Tải Nhanh Bộ Cài Mới Nhất / Direct Downloads (Evergreen Links)
-
-Các liên kết dưới đây luôn tự động trỏ tới phiên bản chính thức mới nhất (`Latest Release`):
-
-| Hệ điều hành / Platform | Kiến trúc | Bộ cài trực tiếp / Direct Download | Ghi chú |
-| :--- | :--- | :--- | :--- |
-| **macOS (Apple Silicon)** | `arm64` (M1 / M2 / M3 / M4) | [**NidoAgent-mac-arm64.dmg**](https://github.com/stevedat/nidoagent-releases/releases/latest/download/NidoAgent-mac-arm64.dmg) | Đã ký số & Apple Notarized (`.dmg` — 285.3 MB) |
-| **macOS (Intel)** | `x64` | [**NidoAgent-mac-x64.dmg**](https://github.com/stevedat/nidoagent-releases/releases/latest/download/NidoAgent-mac-x64.dmg) | Đã ký số & Apple Notarized (`.dmg` — 285.3 MB) |
-| **Windows 10 / 11** | `x64` (64-bit) | [**NidoAgent-win-x64.exe**](https://github.com/stevedat/nidoagent-releases/releases/latest/download/NidoAgent-win-x64.exe) | Bộ cài chuẩn NSIS (`.exe` — 153.8 MB) |
-| **Linux** | `x86_64` (`x64`) | [**NidoAgent-linux-x64.AppImage**](https://github.com/stevedat/nidoagent-releases/releases/latest/download/NidoAgent-linux-x64.AppImage) | Gói độc lập `AppImage` (178.1 MB) |
+Autonomous AI Coding IDE for orchestrating parallel CLI agents on Git worktrees — with a 4-stage Compact Cockpit, local CLI auth auto-detection, built-in **NidoPulse** native APM (`:18080`), embedded browser/emulator CLI, and **NidoBridge** remote control.
 
 ---
 
-## ⚡ Cài Đặt Qua Homebrew (macOS)
+## Direct Downloads
+
+| Platform | Package | Notes |
+| :--- | :--- | :--- |
+| **macOS · Apple Silicon (`arm64`)** | [**NidoAgent-mac-arm64.dmg**](https://github.com/stevedat/nidoagent-releases/releases/latest/download/NidoAgent-mac-arm64.dmg) | `v1.5.0` · `271.4 MB` · macOS 13.4+ (M1–M4) · Developer ID signed + Hardened Runtime · V8 Bytecode |
+| **Windows 10 / 11 (`x64`)** | [**NidoAgent-win-x64.exe**](https://github.com/stevedat/nidoagent-releases/releases/download/v1.0.0/NidoAgent-win-x64.exe) | `v1.0.0` · `153.8 MB` · NSIS installer (`v1.5.0` CI build pending) |
+| **Linux (`x86_64`)** | [**NidoAgent-linux-x64.AppImage**](https://github.com/stevedat/nidoagent-releases/releases/download/v1.0.0/NidoAgent-linux-x64.AppImage) | `v1.0.0` · `178.1 MB` · Portable AppImage (`v1.5.0` CI build pending) |
+
+### Homebrew (macOS Apple Silicon)
 
 ```bash
 brew install --cask stevedat/tap/nidoagent
 ```
 
-Cập nhật lên phiên bản mới:
-```bash
-brew update && brew upgrade --cask nidoagent
-```
+---
+
+## Highlights (`v1.5.0`)
+
+- **Compact Cockpit (4-Stage Flow + Compact ⇄ Pro):** Streamlined `Build → Cross-Check → Preview/Emulator → Ship` workspace with multi-agent cross-check arena, live Pulse auto-fix drawer, and pre-ship security readiness gate.
+- **Zero-Friction Local CLI Auth:** Automatically detects active local credentials for Claude Code, Codex, Gemini CLI, OpenCode, Cursor Agent, Pi, and Aider — with 1-click browser sign-in when unauthenticated.
+- **NidoPulse Native APM (`localhost:18080`) & Auto-Healer:** Embedded Rustrak APM + 79 MCP tools, sidebar error badges, mobile crash catcher (`adb logcat` / `xcrun simctl`), and zero-prompt self-healing without Docker.
+- **Hardened Runtime & Performance Upgrade:** Electron `43.8.10` (CISA KEV Chromium fixes), Node `24.22.3` (19 CVE patches), macOS socket peer-UID hardening (`orca-socket-owner`), ~100 MB dependency reduction, and virtualized terminal/diff rendering.
 
 ---
 
-## ✨ Năng Lực Cốt Lõi / Core Capabilities
+## Screenshots
 
-- **Điều phối đa tác nhân song song trên Git Worktrees:** Vận hành đồng thời Claude Code, Codex, Gemini CLI, OpenCode, Cursor Agent, Pi và Aider trên các nhánh độc lập kèm trình so sánh Diff, kiểm thử GitHub Actions và tạo/gộp Pull Request trực tiếp.
-- **NidoPulse / Rustrak Native APM (`localhost:18080`):** Đóng gói sẵn nhân Rustrak Native APM 34 MB chạy ngầm tự động cùng `rustrak-mcp-bridge` (79 công cụ MCP), hiển thị huy hiệu lỗi trực tiếp trên từng Repo ở Sidebar mà không cần Docker.
-- **Auto-Healer & Zero-SDK Mobile Crash Catcher:** Tự động thu thập crash/exception từ Android Emulator (`adb logcat`), iOS Simulator (`xcrun simctl`) và Web/Backend, sau đó tự động điều phối Agent đang mở đọc stacktrace và vá lỗi (**Zero-Prompt Self-Healing**).
-- **Điều khiển Trình giả lập Di động & Trình duyệt Nhúng (`nidoagent` CLI):** Cho phép Agent tương tác trực tiếp với Android Emulator, iOS Simulator (`nidoagent emulator ...`), cửa sổ ứng dụng máy tính (`nidoagent computer ...`) và trình duyệt nhúng (`nidoagent browser ...`).
-- **NidoBridge & Hệ sinh thái Apple Remote:** Phê duyệt quyền truy cập của Agent, xem tiến độ thực thi và điều khiển phiên làm việc từ xa qua mạng nội bộ/Relay từ iPhone, iPad, Apple Watch và Apple TV.
-- **Nido Skill Cloud Vault:** Khám phá, đóng gói và cài đặt 1 chạm các bộ kỹ năng (`SKILL.md`) qua giao thức `nidoagent://skills/share/<slug>`.
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/01_parallel_multi_agent_worktrees.png" alt="Parallel multi-agent Git worktrees" width="100%" /></td>
+    <td width="50%"><img src="assets/screenshots/02_ai_diff_review_and_pr_lifecycle.png" alt="AI diff review and PR lifecycle" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Parallel Multi-Agent Git Worktrees</b></sub></td>
+    <td align="center"><sub><b>AI Diff Review & PR Lifecycle</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/03_unified_cli_browser_and_emulators.png" alt="Unified CLI browser and mobile emulators" width="100%" /></td>
+    <td width="50%"><img src="assets/screenshots/04_nidopulse_apm_and_auto_healer.png" alt="NidoPulse native APM and Auto-Healer" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Unified CLI, Embedded Browser & Mobile Emulators</b></sub></td>
+    <td align="center"><sub><b>NidoPulse Native APM (:18080) & Auto-Healer</b></sub></td>
+  </tr>
+</table>
+
+### Ecosystem Architecture
+
+<p align="center">
+  <img src="assets/screenshots/architecture_ecosystem_overview.png" alt="NidoAgent architecture overview" width="100%" />
+</p>
 
 ---
 
-## 💎 Mô Hình Sử Dụng / Edition & Community Full Unlock
+## Verify SHA-256 Checksums
 
-| Tính năng | Bản Tiêu Chuẩn (`Standard` — Tải về Miễn phí) | Bản Mở Khoá Cộng Đồng (`Community Full` — Miễn phí 100%) |
-| :--- | :---: | :---: |
-| **Điều phối đa Agent (Claude Code, Codex, Gemini, OpenCode...) & Git Worktrees** | ✅ Miễn phí trọn đời | ✅ |
-| **NidoBridge Remote Control & Trình giả lập Mobile / Browser CLI (`nidoagent`)** | ✅ Miễn phí trọn đời | ✅ |
-| **Bảng điều khiển NidoPulse Native APM (`localhost:18080`) & 79 MCP Tools** | ✅ Miễn phí trọn đời | ✅ |
-| **Tự động sửa lỗi Zero-Prompt (`Auto-Healer` bơm thẳng vào phiên Agent đang chạy)** | 🔒 | ✅ **Mở khoá vĩnh viễn** |
-| **Zero-SDK Mobile Crash Catcher (Tự bắt crash Android Emulator & iOS Simulator)** | 🔒 | ✅ **Mở khoá vĩnh viễn** |
-| **1-Click Deep SDK Setup (Tự động gắn hook cho Flutter, Expo, Next.js, SvelteKit)** | 🔒 | ✅ **Mở khoá vĩnh viễn** |
-
-> 💡 **Mở khoá `Community Full` hoàn toàn miễn phí:** Mở **NidoPulse Center** trong ứng dụng $\rightarrow$ bấm vào huy hiệu **`Standard · Mở khoá Full`** để lấy mã kích hoạt cộng đồng miễn phí (hoặc ủng hộ đội ngũ phát triển 1 ly cà phê tuỳ tâm).
-
----
-
-## 🔐 Kiểm Chứng Toàn Vẹn Tệp / Verify SHA-256 Checksums
-
-Mỗi bản phát hành đều đính kèm tệp [`SHA256SUMS.txt`](https://github.com/stevedat/nidoagent-releases/releases/latest/download/SHA256SUMS.txt). Bạn có thể kiểm tra chữ ký băm sau khi tải về:
+Download [`SHA256SUMS.txt`](https://github.com/stevedat/nidoagent-releases/releases/latest/download/SHA256SUMS.txt) alongside your installer and verify:
 
 ```bash
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
-- 📦 **Danh sách toàn bộ các bản phát hành:** [GitHub Releases (`v1.0.0`, ...)](https://github.com/stevedat/nidoagent-releases/releases)
-- 🌐 **Trang chủ dự án NidoAgent:** [https://nido-holdings.com/projects/nidoagent](https://nido-holdings.com/projects/nidoagent)
-- 🐛 **Báo lỗi & Hỗ trợ kỹ thuật:** [GitHub Issues](https://github.com/stevedat/nidoagent-releases/issues)
+- **All Releases:** [GitHub Releases](https://github.com/stevedat/nidoagent-releases/releases)
+- **Website:** [agent.nido-holdings.com](https://agent.nido-holdings.com)
+- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/stevedat/nidoagent-releases/issues)
